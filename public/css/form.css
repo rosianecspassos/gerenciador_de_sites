@@ -53,28 +53,39 @@
   box-shadow: 0 4px 14px rgba(35, 43, 47, 0.05);
 }
 
-.experiencia-form-card{
+.experiencia-form-card {
   background-color: #ffffff;
   border: 1px solid #e0e6e9;
   border-radius: 12px;
   padding: 28px;
   box-shadow: 0 4px 14px rgba(35, 43, 47, 0.05);
 }
-.formacao-form-card{
-    background-color: #ffffff;
-    border: 1px solid #e0e6e9;
-    border-radius: 12px;
-    padding: 28px;
-    box-shadow: 0 4px 14px rgba(35, 43, 47, 0.05);
+
+.formacao-form-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e6e9;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 14px rgba(35, 43, 47, 0.05);
 
 }
 
-.textbox{
-width: 100%;
+.curso-form-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e6e9;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 14px rgba(35, 43, 47, 0.05);
+
+}
+
+.textbox {
+  width: 100%;
 
 
 }
-.idioma-form-card{
+
+.idioma-form-card {
   background-color: #ffffff;
   border: 1px solid #e0e6e9;
   border-radius: 12px;
@@ -267,6 +278,7 @@ width: 100%;
     justify-content: center;
   }
 }
+
 @media (max-width: 640px) {
   .main-content.form-page {
     padding: 28px 16px 44px;
@@ -279,7 +291,3 @@ width: 100%;
     padding: 20px;
   }
 }
-
-
-
-

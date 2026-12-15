@@ -230,7 +230,7 @@
 }
 
 .sobre-page .item-block-formacao {
-  padding: 14px 16px;
+  padding: 14px 12px;
   border-left: 3px solid var(--sobre-verde);
   border-radius: 0 8px 8px 0;
   background: #ffffff;
@@ -309,7 +309,7 @@
    ========================================= */
 .sobre-page .cursos-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
